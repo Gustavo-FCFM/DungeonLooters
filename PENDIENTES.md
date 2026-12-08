@@ -17,6 +17,16 @@ Una sola vez por máquina, con Unity CERRADO. El repo de GitHub se renombra una 
 - [ ] **Trabajo** (`.../Proyectos Gustavo/GasTest/GasTest`): lo mismo (sin OneDrive), a `.../Proyectos Gustavo/DungeonLooters/DungeonLooters`.
 - [ ] Abrir Claude Code desde la carpeta NUEVA (su memoria del proyecto ya está copiada para la ruta nueva de casa).
 
+## ★ El instalador (25 de noviembre de 2026): `Mercenarios ▸ Build ▸ Hacer el instalador`
+
+El generador del pull request #3 (vampireduke) quedó aceptado y arreglado: la receta pasó a `Tools/Installer/DungeonLooters.iss`
+y la corre Unity desde el menú (ver CLAUDE.md). El `build_installer.py` ya no hace falta (se borró).
+- [x] Instalar **Inno Setup 6** en la PC de casa ✅. En la del trabajo, si se van a hacer instaladores allá (https://jrsoftware.org/isdl.php, opciones por defecto).
+- [x] Hacer una build y correr el menú con esa carpeta: **sale ✅** (`Dungeon Looters Setup B11.exe`, con la B11, en casa).
+- [ ] Probar ese instalador: que instale, abra el juego, cree el acceso en Inicio (y el de escritorio si se marca) y que se
+      desinstale desde Configuración ▸ Aplicaciones.
+- [ ] Poner la versión en Project Settings ▸ Player ▸ Version antes de cada instalador que se reparta (va en el nombre).
+
 ## ★ Mejoras de código (25 de noviembre, pedido de Gustavo): los números de los bots y qué pesa en la build
 
 - **Los números de los bots se ajustan en el Inspector**: molde `Assets/Resources/BotSettings` (un prefab con solo un

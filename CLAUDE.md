@@ -384,6 +384,14 @@ GameplayAbilities, código en Scripts.** Todo va por lo que ES, no por quién lo
   de las escenas de la build y de toda carpeta `Resources`, y marca lo que entra SOLO por estar en una `Resources` (la demo de
   un pack). GitHub no acepta archivos de más de 100 MB: la B10 ya no entró (su `sharedassets0.assets.resS` pesa 194 MB).
 
+- **El instalador: `Mercenarios ▸ Build ▸ Hacer el instalador`** (`MercInstallerBuild`, desde el 25 de noviembre de 2026,
+  sobre el generador que aportó vampireduke en el pull request #3). Se elige la carpeta de una build de Windows y arma
+  `<juego> Setup <versión>.exe` en `Builds/Instaladores` (no se sube; así se reparte una build que no entra en GitHub, como la B10 y la B11). La receta es `Tools/Installer/DungeonLooters.iss`
+  (Inno Setup 6, fuera de `Assets`); la herramienta le pasa con `/D` el nombre y el .exe (los lee de la build: la carpeta
+  `<nombre>_Data`), la versión (Player ▸ Version) y las carpetas, así que la receta no se toca en cada build. Su `AppId` no se
+  cambia nunca (es lo que hace que una versión nueva reemplace a la anterior). Necesita Inno Setup 6 instalado en esa PC; solo
+  desde el menú, no al terminar cada build.
+
 - **Un tag con dos fuentes en el cliente** (el espejo de `NetTags` y algo local) cuenta
   dos veces. `State_Dead` es así: la vida en 0 llega por su SyncVar y el cliente se muere
   solo, y además llega el tag. Por eso `OnNetTagsChanged` le saca TODAS las cuentas cuando
